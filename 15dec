@@ -1,0 +1,5 @@
+### Credential & Secret Handling Rule
+- Preserve the exact literal value of `client_secret` and `client-secret` (including query parameters, form fields, headers, and JSON/XML bodies) from the Postman input in the generated JMeter script.
+- DO NOT replace `client_secret` or `client-secret` with JMeter properties (`__P`, `__property`), User Defined Variables (`${...}`), or empty placeholders.
+- Keep the exact string value intact even if it looks like a secret, token, or password.
+- Apply this rule strictly to `client_secret` / `client-secret` only; other unrelated dynamic parameters may still follow standard conversion rules unless specified otherwise.
